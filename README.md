@@ -2,7 +2,7 @@
 
 # Hi, I'm Naomi 华章 👋
 
-### MAMMOTION HR | Talent Recruiting
+### MAMMOTION HR | Talent Acquisition
 
 📍 Shenzhen / Hong Kong
 
