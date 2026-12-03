@@ -159,21 +159,16 @@ Headquartered in Shenzhen, China, MAMMOTION has established corporate entities i
 
 ### Our Products | 核心产品
 
-**LUBA Series — Robotic Lawn Mowers**
-
-无埋线智能割草机器人，涵盖 LUBA 及 LUBA mini 系列。
-
-**YUKA Series — Smart Lawn Care Robots**
-
-智能庭院养护机器人，部分机型支持割草、清扫及草屑收集。
-
-**SPINO Series — Robotic Pool Cleaners**
-
-面向泳池场景的智能清洁机器人。
-
-**MASTON Series — Commercial Robotic Lawn Mowers**
-
-面向大面积草坪及专业商用场景的智能割草机器人。
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/luba-3-awd.jpg" alt="LUBA 3 AWD 割草机器人" width="480"><br><strong>LUBA Series — Robotic Lawn Mowers</strong><br>无埋线智能割草机器人，涵盖 LUBA 及 LUBA mini 系列。</td>
+    <td width="50%" valign="top"><img src="assets/yuka-mini-2.jpg" alt="YUKA mini 2 割草机器人" width="480"><br><strong>YUKA Series — Smart Lawn Care Robots</strong><br>智能庭院养护机器人，部分机型支持割草、清扫及草屑收集。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/spino-s1-pro.jpg" alt="SPINO S1 Pro 泳池清洁机器人" width="480"><br><strong>SPINO Series — Robotic Pool Cleaners</strong><br>面向泳池场景的智能清洁机器人。</td>
+    <td width="50%" valign="top"><img src="assets/maston.jpg" alt="MASTON 商用割草机器人在高尔夫球场" width="480"><br><strong>MASTON Series — Commercial Robotic Lawn Mowers</strong><br>面向大面积草坪及专业商用场景的智能割草机器人。</td>
+  </tr>
+</table>
 
 ---
 
