@@ -1,98 +1,199 @@
 <div align="center">
 
-# Hi, I'm Naomi Big Gun 👋
+# Hi, I'm Naomi 华章 👋
 
-### Technical Recruiting · Robotics & Smart Manufacturing · Global Talent
+### MAMMOTION HR | Talent Recruiting
 
-连接技术人才与走向全球的团队  
-Connecting technical talent with teams building for the world.
+📍 Shenzhen / Hong Kong
 
-**中文 · 한국어 · English**
+*Connecting great minds with real-world robotics.*
 
-[About Me](#about-me) · [Focus Areas](#focus-areas) · [My Work](#my-work) · [Connect](#connect)
+[MAMMOTION 官网主页](https://mammotion.cn/) · [MammoX 博士招聘入口](https://jobs.mammotion.cn/campus_recruitment/position/list?project=7611844944803137842)
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me | 关于我
 
-你好，我是 **Naomi Big Gun**，一名关注**出海、机器人与智能制造的技术招聘 HR**。
+很高兴认识你！我是库犸科技（MAMMOTION）的 HR Naomi 华章，目前主要负责全球博士及核心研发人才的引进工作。
 
-我的工作覆盖技术校园招聘、博士人才寻访、校企合作与雇主品牌。我喜欢从真实的产品与业务问题出发，理解团队需要什么样的人，也帮助候选人更清楚地了解岗位、团队与成长机会。
+正在寻找对机器人技术有极致追求、希望将前沿研究真正应用于物理世界的研发伙伴。
 
-我曾在韩国学习和生活，能够使用韩语开展商务沟通，也在持续提升英语，关注技术人才与全球化团队之间的连接。
+工作之外，我对语言学习和跨文化交流非常感兴趣，也喜欢探索不同领域的新知识。最近正在解锁第四门语言——日语！
 
-> 好的招聘，始于对技术的好奇、对业务的理解，以及对人的尊重。
+- 🌏 Languages：中文 · English · 한국어 · 日本語（Learning）
+- 💬 WeChat：Naominee1219
+- 📧 Email：[naomi.xu@agilex.ai](mailto:naomi.xu@agilex.ai)
 
-I'm a technical recruiting professional focused on **robotics, smart manufacturing, and companies expanding globally**. My experience spans campus hiring, PhD talent sourcing, university partnerships, and employer branding.
+无论你目前是否有求职计划，都非常期待与你建立长期联系！
 
-With experience living and studying in South Korea, I bring Korean-language communication skills and a cross-cultural perspective to recruiting.
+## ✨ Where to Find Me | 我会出现在哪里呢？
 
-### 한국어 소개
-
-안녕하세요. 로보틱스·스마트 제조 분야와 글로벌 시장으로 성장하는 기업의 기술 인재 채용에 관심을 갖고 있는 **Naomi Big Gun**입니다.
-
-신입 기술 인재 채용, 박사급 인재 발굴, 산학협력, 채용 브랜딩 업무를 경험해 왔습니다. 기술과 제품, 비즈니스를 이해하는 것을 바탕으로 팀에 필요한 인재를 찾고, 지원자가 직무와 팀, 성장 기회를 구체적으로 이해할 수 있도록 돕고자 합니다.
-
-한국 유학 및 생활 경험을 바탕으로 한국어 비즈니스 커뮤니케이션이 가능하며, 한중 간 문화와 업무 방식의 차이를 이해하고 원활한 소통을 돕는 데 강점이 있습니다. 이곳에서는 기술 채용에 대한 생각과 로봇 산업에 관한 학습 기록, AI를 활용한 업무 개선 경험을 나누고자 합니다.
-
-기술에 대한 호기심과 사람에 대한 존중을 바탕으로, 인재와 팀이 함께 성장할 수 있는 연결을 만들어 가겠습니다.
-
-## Focus Areas
-
-| 关注方向 | 我正在深入理解的内容 |
-| :--- | :--- |
-| 🤖 Robotics & Intelligent Hardware | 庭院机器人、智能硬件与真实场景中的产品落地 |
-| 👁️ Technical Talent | 视觉感知、SLAM、规划控制等方向的人才寻访与岗位理解 |
-| 🎓 Early Careers & Research Talent | 研发校招、博士人才、实习生评估与培养 |
-| 🌏 Global Talent | 出海团队的人才需求、跨文化沟通、中韩商务协作 |
-| 🛠️ AI for Recruiting | 探索 AI 与工作流在寻访、招聘运营和内容生产中的应用 |
-
-*这里记录的是我的招聘实践与学习视角。技术内容会尽量注明来源，并持续修正。*
-
-## My Work
-
-### 🎯 Technical Campus Recruiting
-参与研发人才招聘，从人才吸引、甄选流程到 Offer 沟通与招聘复盘，持续思考如何更准确地识别候选人的潜力与工程实践能力。
-
-### 🔬 PhD Talent & University Partnerships
-开展机器人相关博士人才寻访，梳理研究方向与岗位需求的联系，参与校企合作及人才培养项目。
-
-### 🏆 Robotics Community & Employer Branding
-围绕 Robocon、RoboMaster 等机器人赛事人才群体，开展人才吸引与雇主品牌工作，关注从赛场项目到真实产品的成长路径。
-
-### 🌐 Cross-cultural Communication
-结合韩语能力与机器人行业工作经历，支持中韩商务沟通，持续学习全球化团队的协作方式。
-
-## Field Notes
-
-我计划在这里逐步分享：
-
-- **技术招聘笔记**：HR 如何理解感知、SLAM、规划控制等岗位。
-- **机器人人才观察**：赛事经历、研究能力与工程实践如何体现在招聘中。
-- **出海与跨文化沟通**：中韩沟通实践，以及全球化团队的协作观察。
-- **AI 工作流实践**：招聘运营、人才研究与雇主品牌中的具体尝试。
-
-I'll share recruiting notes, robotics talent insights, cross-cultural observations, and practical experiments with AI workflows.
-
-## Currently Learning
-
-📖 技术岗位与机器人产业知识 · English for work · AI 工作流
-
-## Connect
-
-欢迎交流**机器人与智能制造领域的职业机会、技术招聘、校企合作，以及中韩跨文化沟通**。
-
-You can find me here on [GitHub](https://github.com/naomi971219-cmyk).
+GitHub · Google Scholar · LinkedIn · 小红书 · 微信 · 各类学术会议 · 机器人赛事（Robocon / RoboMaster / RoboCup）· 各种有趣的技术交流群
 
 ---
 
-<div align="center">
+## ⚡ We Are Looking For | 我们正在寻找
+
+### MammoX — Global PhD Recruitment
+
+**全球博士技术领军者孵化计划**
+
+**MammoX = Mammotion + X**
+
+X 代表未知，也代表无限可能。
+
+我们希望寻找能够探索下一代机器人技术边界的研究者，他们不仅是算法专家，更有机会成为未来技术路径的制定者。
+
+目前重点关注的研究领域包括但不限于：
+
+### 01. 运动规划与控制 | Motion Planning & Control
+
+- Autonomous Navigation — 自主导航
+- Motion Planning & Trajectory Optimization — 运动规划与轨迹优化
+- Terrain-aware Planning & Traversability — 地形感知规划与可通行性分析
+- Robot Dynamics — 机器人动力学
+- Adaptive Control — 自适应控制
+- Model Predictive Control (MPC) — 模型预测控制
+- Learning-based Planning & Control — 学习型规划与控制
+
+### 02. 定位与建图 | SLAM & Localization
+
+- Visual / LiDAR SLAM — 视觉及激光SLAM
+- Multi-sensor Fusion — 多传感器融合
+- Lifelong Localization & Mapping — 长期定位与建图
+- Robust Localization — 鲁棒定位
+- Relocalization — 重定位
+- Learning-enhanced Localization — 学习增强定位
+
+### 03. 视觉感知 | Visual Perception
+
+- Monocular / Stereo Depth Estimation — 单目及双目深度估计
+- Multimodal Perception — 多模态融合感知
+- Semantic Scene Understanding — 场景语义理解
+- Open-vocabulary Object Detection — 开放词汇目标检测
+- BEV & Spatial Perception — BEV与空间感知
+- Robust Perception & Temporal Consistency — 鲁棒感知与时序一致性
+- Self-supervised Learning — 自监督学习
+
+### 04. 三维重建与空间表征 | 3D Reconstruction & Spatial Representation
+
+- 3D Scene Reconstruction — 三维场景重建
+- Multi-view Geometry — 多视图几何
+- Structure from Motion (SfM) — 运动恢复结构
+- 3D Spatial Representation — 三维空间表征
+- Visual Geometry Foundation Models — 视觉几何基础模型
+- 3D Gaussian Splatting (3DGS)
+- Neural Radiance Fields (NeRF)
+
+### 05. 水下机器人感知与导航 | Underwater Robotics, Perception & Navigation
+
+- Underwater Visual SLAM — 水下视觉SLAM
+- Underwater Perception — 水下环境感知
+- Underwater Depth Estimation — 水下深度估计
+- Underwater Localization & Mapping — 水下定位与建图
+- Underwater Autonomous Navigation — 水下自主导航
+
+### 06. 前沿技术关注方向 | Emerging Research Interests
+
+- Robot Learning — 机器人学习
+- Embodied AI — 具身智能
+- Vision-Language Models (VLM) — 视觉语言模型
+- Vision-Language-Action Models (VLA) — 视觉语言动作模型
+- World Models — 世界模型
+- Robotics Foundation Models — 机器人基础模型
+
+如果你的研究方向不完全局限于上述领域，但同样关注机器人、自主系统及前沿 AI 技术在真实物理世界中的应用，也非常欢迎与我交流。
+
+📍 **Location：** Shenzhen / Hong Kong
+
+🎓 **Target：** 2025–2027 届境内外高校博士
+
+🔗 **Apply Here：** [MammoX 博士招聘入口](https://jobs.mammotion.cn/campus_recruitment/position/list?project=7611844944803137842)
+
+*上述为人才寻访及技术关注领域，具体在招岗位以招聘官网为准。*
+
+---
+
+## 🚀 Why MammoX? | 为什么选择我们
+
+**From Research to Real-World Robotics.**
+
+我们正在解决户外机器人领域最真实、最复杂的问题。
+
+在这里，算法不止停留在论文，而是有机会进入真实产品，在全球规模化应用场景中持续演进。
+
+- **Real-world Challenges | 真实技术挑战** — 面向复杂、动态、非结构化的物理环境，探索机器人自主运行的技术边界。
+- **Technical Ownership | 技术自主权** — 深度参与技术路线探索、核心算法研发及产品技术迭代，而不仅仅是执行既定方案。
+- **Innovation from 0 to 1 | 从零到一的创新** — 参与下一代机器人技术及新产品的预研，推动前沿研究从技术原型走向产业化落地。
+- **Resources & Incentives | 资源与激励** — 通过专项研发资源、跨团队协作及激励机制，支持具有长期价值的技术探索。
+- **Career Development | 多元职业发展** — 探索技术专家、技术团队管理及新业务发展的多元成长路径。
+
+我们期待与你一起，让真正有价值的技术走出实验室。
+
+---
+
+## 🤖 About MAMMOTION | 关于库犸科技
+
+库犸科技（MAMMOTION）创立于2016年，是一家专注于智能户外机器人领域的全球化科技企业，也是国家专精特新“小巨人”企业。
+
+我们致力于通过智能机器人技术彻底解放人类双手，让机器人走进全球家庭及商用场景。
+
+### MAMMOTION in Numbers
+
+| 数据 | 公司实力 |
+| --- | --- |
+| **Global No.1** | 无埋线割草机器人销售额全球第一 |
+| **750,000+** | 全球家庭用户 |
+| **30+** | 全球业务覆盖国家及地区 |
+| **60%+** | 研发人员占比 |
+
+*全球第一数据来源：Frost & Sullivan，统计周期为2024年7月至2025年6月，统计口径为全球无埋线割草机器人销售额。*
+
+### Global Presence | 全球布局
+
+库犸科技总部位于中国深圳，在成都、中国香港、德国、北美及澳大利亚均设有公司主体，持续推进全球化研发、市场拓展及本地化运营。
+
+Headquartered in Shenzhen, China, MAMMOTION has established corporate entities in Chengdu, Hong Kong, Germany, North America and Australia.
+
+### Our Products | 核心产品
+
+**LUBA Series — Robotic Lawn Mowers**
+
+无埋线智能割草机器人，涵盖 LUBA 及 LUBA mini 系列。
+
+**YUKA Series — Smart Lawn Care Robots**
+
+智能庭院养护机器人，部分机型支持割草、清扫及草屑收集。
+
+**SPINO Series — Robotic Pool Cleaners**
+
+面向泳池场景的智能清洁机器人。
+
+**MASTON Series — Commercial Robotic Lawn Mowers**
+
+面向大面积草坪及专业商用场景的智能割草机器人。
+
+---
+
+## 🌐 Learn More | 了解更多
+
+- [MAMMOTION 官网主页](https://mammotion.cn/)
+- [MammoX 博士招聘入口](https://jobs.mammotion.cn/campus_recruitment/position/list?project=7611844944803137842)
+
+## 🤝 Let's Connect!
+
+不必等到毕业，也不必等到有求职计划才联系我们。
+
+无论是机器人技术、学术研究、产业发展，还是未来的职业选择，都非常欢迎与我交流。
+
+💬 WeChat：Naominee1219
+
+📧 Email：[naomi.xu@agilex.ai](mailto:naomi.xu@agilex.ai)
+
+---
 
 **Curious about technology. Thoughtful about people. Open to the world.**
 
-*本页为个人介绍与学习记录，观点仅代表个人。*  
-*Personal profile and learning notes. Views are my own.*
-
-</div>
+**Connecting great minds with real-world robotics.**
